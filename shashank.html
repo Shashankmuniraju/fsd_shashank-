@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css">
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+/* Background */
+.background {
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/8f3b38c6-7b8e-4c1a-8a07-3e3c0d45bce8/3c1a9eaa-0e5c-4e23-9c18-3d7d8a4e5cfa/IN-en-20240101-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+}
+
+/* Dark overlay */
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+}
+
+/* Login Box */
+.login-container {
+    position: relative;
+    max-width: 450px;
+    margin: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.75);
+    padding: 60px;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.login-container h1 {
+    margin-bottom: 28px;
+}
+
+/* Inputs */
+.login-container input {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 16px;
+    padding: 0 15px;
+    background: #333;
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Button */
+.login-container button {
+    width: 100%;
+    height: 50px;
+    background: #e50914;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-container button:hover {
+    background: #f6121d;
+}
+
+/* Options */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-top: 12px;
+    color: #b3b3b3;
+}
+
+.options a {
+    color: #b3b3b3;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* Signup */
+.signup {
+    margin-top: 40px;
+    color: #b3b3b3;
+    font-size: 14px;
+}
+
+.signup span {
+    color: #fff;
+    cursor: pointer;
+}
+
+.signup span:hover {
+    text-decoration: underline;
+}
+
+.signup small {
+    display: block;
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+</head>
+<body>
+
+    <div class="background">
+        <div class="overlay"></div>
+
+        <div class="login-container">
+            <h1>Sign In</h1>
+
+            <form>
+                <input type="email" placeholder="Email or phone number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit">Sign In</button>
+
+                <div class="options">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Need help?</a>
+                </div>
+            </form>
+
+            <div class="signup">
+                <p>New to Netflix? <span>Sign up now.</span></p>
+                <small>
+                    This page is protected by Google reCAPTCHA to ensure you're not a bot.
+                </small>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

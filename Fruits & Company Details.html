@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>Fruits & Company Details</title>
+    </head>
+    <body>
+        <h1>Fruits & Company Details</h1>
+        <script>
+  let fruitStock = [
+    { name: "Apple", price: 120, quantity: 50 },
+    { name: "Banana", price: 40, quantity: 100 },
+    { name: "Mango", price: 150, quantity: 30 }
+  ];
+
+  document.write("<h3>Fruit Stock Details</h3>");
+  fruitStock.forEach(function(fruit) {
+    document.write(
+      "Fruit: " + fruit.name + "<br>" +
+      "Price: ₹" + fruit.price + "<br>" +
+      "Quantity: " + fruit.quantity + "<br><br>"
+    );
+  });
+</script>
+
+    </body>
+</html>

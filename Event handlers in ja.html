@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Event handlers in js</title>
+    </head>
+    <body>
+        <h1>Event handlers in js</h1>
+        <label>Username:</label>
+        <input type="text" id="username"><br> <br>
+        <label>Password:</label>
+        <input type="password" id="password"><br><br>
+        <button onclick="Event()">log in</button> 
+        <p id="result"></p> 
+        <script>
+           function Event(){
+            // alert("Hello Shashank");
+            var username =document.getElementById("username").value;
+            var password =document.getElementById("password").value;
+
+            if(username == "Shashank" && password =="123" );
+            document.getElementById("result").innerHTML= "login succesfull"
+            // document.writeln("login succfully!!");
+           }
+           else{
+            // document.writeln(login Faild);
+            document.getElementById("result").innerHTML= "login failed"
+           }
+        </script>
+    </body>
+</html>
